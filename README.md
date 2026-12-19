@@ -90,7 +90,7 @@ Because this is a daily panel dataset (same store–SKU pairs repeated over 30 d
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/<your-username>/QuickCart-Stockout-Risk-ML.git
+   git clone https://github.com/vedantpaithankar8888/QuickCart-Stockout-Risk-ML.git
    cd QuickCart-Stockout-Risk-ML
    ```
 
